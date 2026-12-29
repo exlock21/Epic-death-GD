@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091" },
+    "version": "v1.0.0",
+    "id": "tunombre.muerte-anime",
+    "name": "Muerte Anime",
+    "developer": "TuNombre",
+    "description": "Escena cinematografica estilo anime al morir."
+}
